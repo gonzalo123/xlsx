@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xxd:*)",
+      "Bash(source:*)",
+      "Bash(find:*)",
+      "Bash(ls:*)",
+      "WebFetch(domain:strandsagents.com)",
+      "Bash(python -c:*)",
+      "Bash(poetry add:*)",
+      "Bash(make test:*)",
+      "WebFetch(domain:gonzalo123.com)",
+      "Bash(git -C /Users/gayuso/projects/experiments/xlsx log --oneline)",
+      "Bash(wc:*)"
+    ]
+  }
+}

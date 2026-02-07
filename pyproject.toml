@@ -1,0 +1,32 @@
+[project]
+name = "xlsx"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Gonzalo Ayuso",email = "gonzalo123@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "strands-agents-tools (>=0.2.19,<0.3.0)",
+    "click (>=8.3.1,<9.0.0)",
+    "bedrock-agentcore (>=1.2.0,<2.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.pyright]
+pythonPath = "src"
+include = ["src"]
+typeCheckingMode = "basic"
+[dependency-groups]
+dev = [
+    "pytest (>=9.0.2,<10.0.0)"
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
