@@ -40,7 +40,7 @@ def run(input_file: str, output_file: str | None):
     click.echo(f"Done: {str(response)}")
 ```
 
-The agent factory wraps the Strands SDK configuration — model selection, retry logic, sliding window conversation management:
+The agent factory wraps the Strands SDK configuration, model selection, retry logic, sliding window conversation management:
 
 ```python
 def create_agent(
@@ -130,7 +130,7 @@ def xlsx_enhancer(input_file: str, output_file: str, instructions: str = "") -> 
         return XlsxResult(success=False, error=f"Sandbox I/O failed: {e}").model_dump()
 ```
 
-The inner agent receives two carefully crafted prompts. The system prompt enforces hard rules about Excel integrity — formulas instead of hardcoded values, sheet name constraints, error handling. The user prompt defines the exact structure: Dashboard with KPI formulas, formatted Data sheet, executive Summary with LLM-generated insights, and Analysis sheets with charts.
+The inner agent receives two carefully crafted prompts. The system prompt enforces hard rules about Excel integrity, formulas instead of hardcoded values, sheet name constraints, error handling. The user prompt defines the exact structure: Dashboard with KPI formulas, formatted Data sheet, executive Summary with LLM-generated insights, and Analysis sheets with charts.
 
 ## The formula-first philosophy
 
@@ -189,7 +189,7 @@ class SandboxIO:
         local_path.write_bytes(file_bytes)
 ```
 
-The `PK\x03\x04` check validates the ZIP magic bytes — every xlsx file is a ZIP archive internally.
+The `PK\x03\x04` check validates the ZIP magic bytes, every xlsx file is a ZIP archive internally.
 
 ## The original xlsx file
 
